@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">PesanAja</string>
+    <string name="title_mesen_makanan">Pesan Makanan</string>
+    <string name="title_sign_up">Sign Up</string>
+    <string name="title_login_user">Login User</string>
+    <string name="title_register">Register</string>
+    <string name="title_delivery">Alamat Pengiriman</string>
+    <string name="subtitle_mesen_makanan">Silahkan Memilih</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nama_alamat">Alamat</string>
+    <string name="patokan_alamat">Patokan Alamat Lengkap</string>
+    <string name="halo_david">Halo David</string>
+    <string name="makanan">Pilihan Makanan</string>
+    <string name="minuman">Pilihan Minuman</string>
+    <string name="desc_cimol">Cimol</string>
+    <string name="desc_seblak">Seblak</string>
+    <string name="desc_esteler">Es Teler</string>
+    <string name="desc_eskocok">Es Kocok</string>
+    <string name="desc_closing">Pesanan kamu udah kami terima. Tunggu bentar ya, makanan lezat segera datang ke meja kamu 🍔🥤</string>
+    <string name="orderan">Pesanan Saya:</string>
+    <string name="home">Home</string>
+    <string name="order">Order</string>
+    <string name="profile">Profile</string>
+    <string name="checkbox_login">Ingat Saya</string>
+    <string name="button_start_now">Mulai</string>
+    <string name="button_register">Register</string>
+    <string name="button_login">Login</string>
+    <string name="button_pesan">Pesan</string>
+    <string name="button_kirim">Kirim</string>
+    <string name="button_order">Order dan Kirim</string>
+    <string name="button_pesan_lagi">Pesan Lagi</string>
+</resources>
