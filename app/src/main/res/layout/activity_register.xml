@@ -7,7 +7,7 @@
     android:orientation="vertical"
     android:padding="24dp"
     android:gravity="center"
-    android:background="#FFFFFF"
+    android:background="@drawable/bg_gradient"
     tools:context=".SignUpActivity">
 
     <TextView
@@ -56,6 +56,16 @@
         android:layout_marginEnd="24dp"
         android:background="@drawable/border"
         android:layout_marginTop="8dp"/>
+
+    <CheckBox
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/cbLogin"
+        android:text="@string/checkbox_register"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"/>
 
     <Button
         android:id="@+id/btnRegister"

@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FFFFFF"
+    android:background="@drawable/bg_gradient"
     android:padding="20dp">
 
 <ScrollView
@@ -28,15 +28,16 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
                 android:text="@string/makanan"
-                android:textSize="18sp"
-                android:layout_marginTop="12dp" />
+                android:gravity="center"
+                android:textSize="18sp" />
 
             <RadioGroup
                 android:id="@+id/radioGroupMakanan"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp">
+                android:layout_marginTop="10dp">
 
                 <RadioButton
                     android:layout_width="match_parent"
@@ -50,7 +51,28 @@
                     android:layout_height="wrap_content"
                     android:text="@string/desc_seblak"
                     android:background="@drawable/border"
-                    android:layout_marginTop="6dp"/>
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_cilok"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_basreng"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_nasgor"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
             </RadioGroup>
 
             <TextView
@@ -58,13 +80,14 @@
                 android:layout_height="wrap_content"
                 android:text="@string/minuman"
                 android:textSize="18sp"
-                android:layout_marginTop="12dp"/>
+                android:gravity="center"
+                android:layout_marginTop="10dp"/>
 
             <RadioGroup
                 android:id="@+id/radioGroupMinuman"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp">
+                android:layout_marginTop="10dp">
 
                 <RadioButton
                     android:layout_width="match_parent"
@@ -78,7 +101,28 @@
                     android:layout_height="wrap_content"
                     android:text="@string/desc_eskocok"
                     android:background="@drawable/border"
-                    android:layout_marginTop="6dp"/>
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_esbuah"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_jus"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
+
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/desc_esdoger"
+                    android:background="@drawable/border"
+                    android:layout_marginBottom="6dp"/>
             </RadioGroup>
         </LinearLayout>
     </ScrollView>

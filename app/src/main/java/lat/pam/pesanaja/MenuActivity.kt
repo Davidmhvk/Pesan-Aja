@@ -2,37 +2,43 @@ package lat.pam.pesanaja
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.Button
-import android.widget.RadioGroup
-import android.widget.Toast
-import android.widget.RadioButton
+import android.widget.*
 import androidx.appcompat.app.AppCompatActivity
 
-
 class MenuActivity : AppCompatActivity() {
-    private lateinit var radioGroup: RadioGroup
+
+    private lateinit var radioGroupMakanan: RadioGroup
+    private lateinit var radioGroupMinuman: RadioGroup
     private lateinit var btnKirim: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_menu)
 
-        radioGroup = findViewById(R.id.radioGroupMakanan)
+        radioGroupMakanan = findViewById(R.id.radioGroupMakanan)
+        radioGroupMinuman = findViewById(R.id.radioGroupMinuman)
         btnKirim = findViewById(R.id.btnPesan)
 
         btnKirim.setOnClickListener {
-            val checkedId = radioGroup.checkedRadioButtonId
+            val idMakanan = radioGroupMakanan.checkedRadioButtonId
+            val idMinuman = radioGroupMinuman.checkedRadioButtonId
 
-            if (checkedId == -1) {
+            if (idMakanan == -1) {
                 Toast.makeText(this, "Pilih makanan dulu!", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
-            val radioButton = findViewById<RadioButton>(checkedId)
-            val pilihan = radioButton.text.toString()
+            if (idMinuman == -1) {
+                Toast.makeText(this, "Pilih minuman dulu!", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
+
+            val namaMakanan = findViewById<RadioButton>(idMakanan).text.toString()
+            val namaMinuman = findViewById<RadioButton>(idMinuman).text.toString()
 
             val intent = Intent(this, OrderActivity::class.java)
-            intent.putExtra("PESANAN", pilihan)
+            intent.putExtra("PESANAN_MAKANAN", namaMakanan)
+            intent.putExtra("PESANAN_MINUMAN", namaMinuman)
             startActivity(intent)
         }
     }

@@ -18,8 +18,11 @@ class OrderActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
-        val tvPesanan = findViewById<TextView>(R.id.textPesanan)
-        val pesanan = intent.getStringExtra("PESANAN")
-        tvPesanan.text = "Pesanan saya: $pesanan"
+        val makanan = intent.getStringExtra("PESANAN_MAKANAN")
+        val minuman = intent.getStringExtra("PESANAN_MINUMAN")
+
+        val textPesanan = findViewById<TextView>(R.id.textpesanan)
+
+        textPesanan.text = "Pesanan Anda:\n\n🍽 Makanan: $makanan\n🥤 Minuman: $minuman"
     }
 }
